@@ -1,0 +1,34 @@
+{
+  "engagement_id": "PT-20260427-001",
+  "generated_at": "2026-04-27T19:31:16.465910",
+  "target": "127.0.0.1",
+  "findings_count": 2,
+  "findings": [
+    {
+      "target": "127.0.0.1",
+      "port": 135,
+      "service": "Microsoft Windows RPC msrpc",
+      "severity": "INFO",
+      "title": "Open Port: 135/tcp",
+      "description": "TCP port 135 is open running Microsoft Windows RPC msrpc",
+      "remediation": "Review if this port needs to be exposed to the network.",
+      "evidence": "nmap scan result: open",
+      "cvss_score": 0.0,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+      "category": "network"
+    },
+    {
+      "target": "127.0.0.1",
+      "port": 445,
+      "service": "microsoft-ds",
+      "severity": "INFO",
+      "title": "Open Port: 445/tcp",
+      "description": "TCP port 445 is open running  microsoft-ds",
+      "remediation": "Review if this port needs to be exposed to the network.",
+      "evidence": "nmap scan result: open",
+      "cvss_score": 0.0,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+      "category": "network"
+    }
+  ]
+}

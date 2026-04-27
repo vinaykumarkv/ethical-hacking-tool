@@ -1,0 +1,30 @@
+{
+  "engagement_id": "PT-2026-001",
+  "generated_at": "2026-04-27T19:14:01.783608",
+  "target": "127.0.0.1",
+  "findings_count": 2,
+  "findings": [
+    {
+      "target": "127.0.0.1",
+      "port": 3306,
+      "service": "MySQL mysql",
+      "severity": "INFO",
+      "title": "Open Port: 3306/tcp",
+      "description": "TCP port 3306 is open running MySQL mysql 8.0.44",
+      "remediation": "Review if this port needs to be exposed to the network.",
+      "evidence": "nmap scan result: open",
+      "cvss_score": null
+    },
+    {
+      "target": "127.0.0.1",
+      "port": 8080,
+      "service": "Apache httpd http",
+      "severity": "INFO",
+      "title": "Open Port: 8080/tcp",
+      "description": "TCP port 8080 is open running Apache httpd http",
+      "remediation": "Review if this port needs to be exposed to the network.",
+      "evidence": "nmap scan result: open",
+      "cvss_score": null
+    }
+  ]
+}

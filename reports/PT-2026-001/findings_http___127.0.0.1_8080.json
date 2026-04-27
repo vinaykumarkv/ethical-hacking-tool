@@ -1,0 +1,63 @@
+{
+  "engagement_id": "PT-2026-001",
+  "generated_at": "2026-04-27T19:14:02.330653",
+  "target": "http://127.0.0.1:8080",
+  "findings_count": 5,
+  "findings": [
+    {
+      "target": "http://127.0.0.1:8080",
+      "port": 80,
+      "service": "HTTP",
+      "severity": "MEDIUM",
+      "title": "Missing Security Header: Strict-Transport-Security",
+      "description": "HSTS missing - enables SSL stripping attacks",
+      "remediation": "Implement the Strict-Transport-Security header in web server configuration.",
+      "evidence": "Header not present in response",
+      "cvss_score": null
+    },
+    {
+      "target": "http://127.0.0.1:8080",
+      "port": 80,
+      "service": "HTTP",
+      "severity": "MEDIUM",
+      "title": "Missing Security Header: X-Content-Type-Options",
+      "description": "X-Content-Type-Options missing - enables MIME sniffing",
+      "remediation": "Implement the X-Content-Type-Options header in web server configuration.",
+      "evidence": "Header not present in response",
+      "cvss_score": null
+    },
+    {
+      "target": "http://127.0.0.1:8080",
+      "port": 80,
+      "service": "HTTP",
+      "severity": "MEDIUM",
+      "title": "Missing Security Header: X-Frame-Options",
+      "description": "X-Frame-Options missing - enables clickjacking",
+      "remediation": "Implement the X-Frame-Options header in web server configuration.",
+      "evidence": "Header not present in response",
+      "cvss_score": null
+    },
+    {
+      "target": "http://127.0.0.1:8080",
+      "port": 80,
+      "service": "HTTP",
+      "severity": "MEDIUM",
+      "title": "Missing Security Header: Content-Security-Policy",
+      "description": "CSP missing - increases XSS impact",
+      "remediation": "Implement the Content-Security-Policy header in web server configuration.",
+      "evidence": "Header not present in response",
+      "cvss_score": null
+    },
+    {
+      "target": "http://127.0.0.1:8080",
+      "port": 80,
+      "service": "HTTP",
+      "severity": "LOW",
+      "title": "Server Banner Disclosure",
+      "description": "Server header reveals: Apache",
+      "remediation": "Configure server to suppress or obfuscate version banners.",
+      "evidence": "Server: Apache",
+      "cvss_score": null
+    }
+  ]
+}

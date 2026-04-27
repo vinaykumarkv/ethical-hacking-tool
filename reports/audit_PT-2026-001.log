@@ -1,0 +1,82 @@
+[2026-04-27T18:45:59.920251] [3e281c2734858ba8] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 19:45:59,923 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T18:46:12.769122] [dc79be581c47a46a] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 19:46:12,771 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T18:51:45.421134] [1543f04229551952] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 19:51:45,424 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:01:01.285877] [259b95099993805e] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 20:01:01,289 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:07:54.437919] [b2d40ebbdf3ed125] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 20:07:54,441 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:07:54.504904] [17eae0d048eb7a19] ACTION=SCAN_START TARGET=127.0.0.1 DETAILS=type=port_scan PREV=b2d40ebbdf3ed125
+2026-04-27 20:07:54,507 [INFO] SCAN_START -> 127.0.0.1 type=port_scan
+[2026-04-27T19:08:02.922249] [00e2773d42e548c2] ACTION=SCAN_END TARGET=127.0.0.1 DETAILS= PREV=17eae0d048eb7a19
+2026-04-27 20:08:02,924 [INFO] SCAN_END -> 127.0.0.1 
+[2026-04-27T19:08:02.924826] [f58b62c67953b260] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 3306/tcp PREV=00e2773d42e548c2
+2026-04-27 20:08:02,927 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 3306/tcp
+[2026-04-27T19:08:02.928024] [213e45d080ce5591] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 8080/tcp PREV=f58b62c67953b260
+2026-04-27 20:08:02,931 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 8080/tcp
+[2026-04-27T19:09:33.847601] [0de22ff37103305e] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 20:09:33,850 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:09:33.910809] [bf84fab6d7461c9a] ACTION=SCAN_START TARGET=127.0.0.1 DETAILS=type=port_scan PREV=0de22ff37103305e
+2026-04-27 20:09:33,914 [INFO] SCAN_START -> 127.0.0.1 type=port_scan
+[2026-04-27T19:09:42.228423] [2f28e7aea74560f5] ACTION=SCAN_END TARGET=127.0.0.1 DETAILS= PREV=bf84fab6d7461c9a
+2026-04-27 20:09:42,231 [INFO] SCAN_END -> 127.0.0.1 
+[2026-04-27T19:09:42.232087] [eb4f6f6c1ace52d1] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 3306/tcp PREV=2f28e7aea74560f5
+2026-04-27 20:09:42,234 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 3306/tcp
+[2026-04-27T19:09:42.234894] [cfe6c4e27c8ca519] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 8080/tcp PREV=eb4f6f6c1ace52d1
+2026-04-27 20:09:42,237 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 8080/tcp
+[2026-04-27T19:09:42.245977] [7ae409e2c0b3a570] ACTION=SCAN_START TARGET=https://localhost DETAILS=type=web_scan PREV=cfe6c4e27c8ca519
+2026-04-27 20:09:42,249 [INFO] SCAN_START -> https://localhost type=web_scan
+[2026-04-27T19:09:46.834174] [bd40030487d90127] ACTION=ERROR TARGET=https://localhost DETAILS=HTTPSConnectionPool(host='localhost', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='localhost', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")) PREV=7ae409e2c0b3a570
+2026-04-27 20:09:46,838 [INFO] ERROR -> https://localhost HTTPSConnectionPool(host='localhost', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='localhost', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+[2026-04-27T19:09:46.838713] [c7d5977d716850ac] ACTION=SCAN_END TARGET=https://localhost DETAILS= PREV=bd40030487d90127
+2026-04-27 20:09:46,842 [INFO] SCAN_END -> https://localhost 
+[2026-04-27T19:11:14.688508] [bb17873f81b43ce2] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 20:11:14,692 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:11:14.750983] [12a1d04c8c464177] ACTION=SCAN_START TARGET=127.0.0.1 DETAILS=type=port_scan PREV=bb17873f81b43ce2
+2026-04-27 20:11:14,755 [INFO] SCAN_START -> 127.0.0.1 type=port_scan
+[2026-04-27T19:11:23.066468] [02b1f0ef373c902b] ACTION=SCAN_END TARGET=127.0.0.1 DETAILS= PREV=12a1d04c8c464177
+2026-04-27 20:11:23,070 [INFO] SCAN_END -> 127.0.0.1 
+[2026-04-27T19:11:23.071165] [d8bba6260a196b45] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 3306/tcp PREV=02b1f0ef373c902b
+2026-04-27 20:11:23,073 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 3306/tcp
+[2026-04-27T19:11:23.074028] [4ef18ed37509ef89] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 8080/tcp PREV=d8bba6260a196b45
+2026-04-27 20:11:23,076 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 8080/tcp
+[2026-04-27T19:11:23.085154] [1396d3aa2e0c03e8] ACTION=SCAN_START TARGET=http://127.0.0.1:8080 DETAILS=type=web_scan PREV=4ef18ed37509ef89
+2026-04-27 20:11:23,088 [INFO] SCAN_START -> http://127.0.0.1:8080 type=web_scan
+[2026-04-27T19:11:23.597179] [d8c60ba2fbe815f9] ACTION=SCAN_END TARGET=http://127.0.0.1:8080 DETAILS= PREV=1396d3aa2e0c03e8
+2026-04-27 20:11:23,601 [INFO] SCAN_END -> http://127.0.0.1:8080 
+[2026-04-27T19:11:23.601646] [7ba2be19f105c1cb] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: Strict-Transport-Security PREV=d8c60ba2fbe815f9
+2026-04-27 20:11:23,604 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: Strict-Transport-Security
+[2026-04-27T19:11:23.604736] [087748b62c74bc4a] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options PREV=7ba2be19f105c1cb
+2026-04-27 20:11:23,607 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options
+[2026-04-27T19:11:23.607694] [0fd5f46d2dc76388] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Frame-Options PREV=087748b62c74bc4a
+2026-04-27 20:11:23,611 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Frame-Options
+[2026-04-27T19:11:23.611406] [42aae3a29030281f] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: Content-Security-Policy PREV=0fd5f46d2dc76388
+2026-04-27 20:11:23,614 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: Content-Security-Policy
+[2026-04-27T19:11:23.615151] [425df3c38b6531d9] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=LOW finding=Server Banner Disclosure PREV=42aae3a29030281f
+2026-04-27 20:11:23,621 [INFO] FINDING -> http://127.0.0.1:8080 severity=LOW finding=Server Banner Disclosure
+[2026-04-27T19:13:53.437187] [2ca147a50363d7e1] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 20:13:53,441 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:13:53.496605] [2682cea40c0c13c4] ACTION=SCAN_START TARGET=127.0.0.1 DETAILS=type=port_scan PREV=2ca147a50363d7e1
+2026-04-27 20:13:53,500 [INFO] SCAN_START -> 127.0.0.1 type=port_scan
+[2026-04-27T19:14:01.772126] [f6abaecfa12e4977] ACTION=SCAN_END TARGET=127.0.0.1 DETAILS= PREV=2682cea40c0c13c4
+2026-04-27 20:14:01,775 [INFO] SCAN_END -> 127.0.0.1 
+[2026-04-27T19:14:01.776090] [dd068ae3bad865a2] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 3306/tcp PREV=f6abaecfa12e4977
+2026-04-27 20:14:01,779 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 3306/tcp
+[2026-04-27T19:14:01.779838] [a4be4a2c54d5e5a6] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 8080/tcp PREV=dd068ae3bad865a2
+2026-04-27 20:14:01,783 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 8080/tcp
+[2026-04-27T19:14:01.790256] [ff94655d09bf6d33] ACTION=SCAN_START TARGET=http://127.0.0.1:8080 DETAILS=type=web_scan PREV=a4be4a2c54d5e5a6
+2026-04-27 20:14:01,794 [INFO] SCAN_START -> http://127.0.0.1:8080 type=web_scan
+[2026-04-27T19:14:02.302430] [327a404cf8f943f8] ACTION=SCAN_END TARGET=http://127.0.0.1:8080 DETAILS= PREV=ff94655d09bf6d33
+2026-04-27 20:14:02,306 [INFO] SCAN_END -> http://127.0.0.1:8080 
+[2026-04-27T19:14:02.307067] [8ddab5f37354753c] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: Strict-Transport-Security PREV=327a404cf8f943f8
+2026-04-27 20:14:02,311 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: Strict-Transport-Security
+[2026-04-27T19:14:02.311784] [b09688d94db14963] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options PREV=8ddab5f37354753c
+2026-04-27 20:14:02,316 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options
+[2026-04-27T19:14:02.316560] [7372f72470de8569] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Frame-Options PREV=b09688d94db14963
+2026-04-27 20:14:02,321 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Frame-Options
+[2026-04-27T19:14:02.321469] [57e3158e43a14fa4] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: Content-Security-Policy PREV=7372f72470de8569
+2026-04-27 20:14:02,325 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: Content-Security-Policy
+[2026-04-27T19:14:02.326071] [b82888efbec8da0a] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=LOW finding=Server Banner Disclosure PREV=57e3158e43a14fa4
+2026-04-27 20:14:02,330 [INFO] FINDING -> http://127.0.0.1:8080 severity=LOW finding=Server Banner Disclosure

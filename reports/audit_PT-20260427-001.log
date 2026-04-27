@@ -1,0 +1,60 @@
+[2026-04-27T19:31:07.714387] [6dfeb71df90435d7] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 20:31:07,717 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:31:07.823340] [582a4828e5a1d818] ACTION=SCAN_START TARGET=127.0.0.1 DETAILS=type=port_scan PREV=6dfeb71df90435d7
+2026-04-27 20:31:07,825 [INFO] SCAN_START -> 127.0.0.1 type=port_scan
+[2026-04-27T19:31:16.455062] [5a51778610910211] ACTION=SCAN_END TARGET=127.0.0.1 DETAILS= PREV=582a4828e5a1d818
+2026-04-27 20:31:16,458 [INFO] SCAN_END -> 127.0.0.1 
+[2026-04-27T19:31:16.458493] [f9be3bb5a2362880] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 135/tcp PREV=5a51778610910211
+2026-04-27 20:31:16,462 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 135/tcp
+[2026-04-27T19:31:16.462456] [0609a1037e287ae0] ACTION=FINDING TARGET=127.0.0.1 DETAILS=severity=INFO finding=Open Port: 445/tcp PREV=f9be3bb5a2362880
+2026-04-27 20:31:16,465 [INFO] FINDING -> 127.0.0.1 severity=INFO finding=Open Port: 445/tcp
+[2026-04-27T19:31:29.254541] [a8874808002b7d8e] ACTION=SCAN_START TARGET=http://127.0.0.1:8080 DETAILS=type=api_fuzz PREV=0609a1037e287ae0
+2026-04-27 20:31:29,258 [INFO] SCAN_START -> http://127.0.0.1:8080 type=api_fuzz
+[2026-04-27T19:31:51.380983] [bfa823fa3440ba59] ACTION=SCAN_END TARGET=http://127.0.0.1:8080 DETAILS= PREV=a8874808002b7d8e
+2026-04-27 20:31:51,384 [INFO] SCAN_END -> http://127.0.0.1:8080 
+[2026-04-27T19:33:18.716334] [dbc15a33f385a863] ACTION=SCAN_START TARGET=http://127.0.0.1:8080 DETAILS=type=web_scan PREV=bfa823fa3440ba59
+2026-04-27 20:33:18,720 [INFO] SCAN_START -> http://127.0.0.1:8080 type=web_scan
+[2026-04-27T19:33:19.227408] [7dbede881e791782] ACTION=SCAN_END TARGET=http://127.0.0.1:8080 DETAILS= PREV=dbc15a33f385a863
+2026-04-27 20:33:19,230 [INFO] SCAN_END -> http://127.0.0.1:8080 
+[2026-04-27T19:33:19.230971] [e47ba87dc39a9ab3] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=HIGH finding=Missing Security Header: Strict-Transport-Security PREV=7dbede881e791782
+2026-04-27 20:33:19,234 [INFO] FINDING -> http://127.0.0.1:8080 severity=HIGH finding=Missing Security Header: Strict-Transport-Security
+[2026-04-27T19:33:19.234975] [845aca030dd942d3] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options PREV=e47ba87dc39a9ab3
+2026-04-27 20:33:19,238 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options
+[2026-04-27T19:33:19.238727] [999060e2f2f0904f] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Frame-Options PREV=845aca030dd942d3
+2026-04-27 20:33:19,242 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Frame-Options
+[2026-04-27T19:33:19.243263] [bcb0894147930337] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: Content-Security-Policy PREV=999060e2f2f0904f
+2026-04-27 20:33:19,247 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: Content-Security-Policy
+[2026-04-27T19:33:19.247635] [5035784e4ce1e3f9] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=LOW finding=Server Banner Disclosure PREV=bcb0894147930337
+2026-04-27 20:33:19,251 [INFO] FINDING -> http://127.0.0.1:8080 severity=LOW finding=Server Banner Disclosure
+[2026-04-27T19:33:47.694019] [d3ecbb12ffbb8286] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 20:33:47,697 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:33:47.762658] [5f7087495b6c6b5e] ACTION=SCAN_START TARGET=http://127.0.0.1:8080 DETAILS=type=web_scan PREV=d3ecbb12ffbb8286
+2026-04-27 20:33:47,766 [INFO] SCAN_START -> http://127.0.0.1:8080 type=web_scan
+[2026-04-27T19:33:48.272897] [ca3d4342fba51003] ACTION=SCAN_END TARGET=http://127.0.0.1:8080 DETAILS= PREV=5f7087495b6c6b5e
+2026-04-27 20:33:48,276 [INFO] SCAN_END -> http://127.0.0.1:8080 
+[2026-04-27T19:33:48.277315] [19c4bedd880791e1] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=HIGH finding=Missing Security Header: Strict-Transport-Security PREV=ca3d4342fba51003
+2026-04-27 20:33:48,280 [INFO] FINDING -> http://127.0.0.1:8080 severity=HIGH finding=Missing Security Header: Strict-Transport-Security
+[2026-04-27T19:33:48.281254] [4d496489fcfc637d] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options PREV=19c4bedd880791e1
+2026-04-27 20:33:48,285 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options
+[2026-04-27T19:33:48.285396] [222826b82319e9cc] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Frame-Options PREV=4d496489fcfc637d
+2026-04-27 20:33:48,288 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Frame-Options
+[2026-04-27T19:33:48.289177] [fb2d5ed203e584d5] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: Content-Security-Policy PREV=222826b82319e9cc
+2026-04-27 20:33:48,293 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: Content-Security-Policy
+[2026-04-27T19:33:48.293544] [f486382d72213509] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=LOW finding=Server Banner Disclosure PREV=fb2d5ed203e584d5
+2026-04-27 20:33:48,297 [INFO] FINDING -> http://127.0.0.1:8080 severity=LOW finding=Server Banner Disclosure
+[2026-04-27T19:34:23.252219] [0c4b9cb30dc93019] ACTION=SYSTEM TARGET=Audit chain initialized DETAILS= PREV=0000000000000000
+2026-04-27 20:34:23,256 [INFO] SYSTEM -> Audit chain initialized 
+[2026-04-27T19:34:23.324937] [fd9067d9051cc61c] ACTION=SCAN_START TARGET=http://127.0.0.1:8080 DETAILS=type=web_scan PREV=0c4b9cb30dc93019
+2026-04-27 20:34:23,329 [INFO] SCAN_START -> http://127.0.0.1:8080 type=web_scan
+[2026-04-27T19:34:24.334558] [5a7c8fc1bbb91226] ACTION=SCAN_END TARGET=http://127.0.0.1:8080 DETAILS= PREV=fd9067d9051cc61c
+2026-04-27 20:34:24,338 [INFO] SCAN_END -> http://127.0.0.1:8080 
+[2026-04-27T19:34:24.338636] [21d9d85dd676bc7b] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=HIGH finding=Missing Security Header: Strict-Transport-Security PREV=5a7c8fc1bbb91226
+2026-04-27 20:34:24,342 [INFO] FINDING -> http://127.0.0.1:8080 severity=HIGH finding=Missing Security Header: Strict-Transport-Security
+[2026-04-27T19:34:24.342869] [a95518fbfe84ceed] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options PREV=21d9d85dd676bc7b
+2026-04-27 20:34:24,347 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Content-Type-Options
+[2026-04-27T19:34:24.347665] [3557ba7aa0938f53] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: X-Frame-Options PREV=a95518fbfe84ceed
+2026-04-27 20:34:24,351 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: X-Frame-Options
+[2026-04-27T19:34:24.352168] [c725a5c841bce901] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=MEDIUM finding=Missing Security Header: Content-Security-Policy PREV=3557ba7aa0938f53
+2026-04-27 20:34:24,356 [INFO] FINDING -> http://127.0.0.1:8080 severity=MEDIUM finding=Missing Security Header: Content-Security-Policy
+[2026-04-27T19:34:24.356789] [29794c2b2bdd6311] ACTION=FINDING TARGET=http://127.0.0.1:8080 DETAILS=severity=LOW finding=Server Banner Disclosure PREV=c725a5c841bce901
+2026-04-27 20:34:24,361 [INFO] FINDING -> http://127.0.0.1:8080 severity=LOW finding=Server Banner Disclosure
